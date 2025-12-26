@@ -1,0 +1,38 @@
+{
+  "app_heading": {
+    "text": "Canva Find & Replace",
+    "description": "Main heading at the top of the app"
+  },
+  "find_label": {
+    "text": "Find:",
+    "description": "Label next to the input box where users type the text they want to find"
+  },
+  "replace_label": {
+    "text": "Replace with:",
+    "description": "Label next to the input box where users type the replacement text"
+  },
+  "replace_all_button": {
+    "text": "Replace All Text",
+    "description": "Button at the bottom of the app that triggers replacing text across all pages"
+  },
+  "empty_find_alert": {
+    "text": "Please enter text to find!",
+    "description": "Alert shown when the user clicks 'Replace All Text' without entering anything in the Find input"
+  },
+  "editor_success_alert": {
+    "text": "Text replaced on all pages in Editor!",
+    "description": "Alert shown when text replacement is successful in Canva Editor mode"
+  },
+  "preview_success_alert": {
+    "text": "Preview: Text replaced!",
+    "description": "Alert shown when text replacement is simulated in Preview mode"
+  },
+  "button_clicked_alert": {
+    "text": "Button clicked! This works!",
+    "description": "Alert used for testing click functionality in Preview mode"
+  },
+  "preview_heading": {
+    "text": "Preview Pages",
+    "description": "Heading above the simulated preview pages in Preview mode"
+  }
+}

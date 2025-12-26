@@ -1,0 +1,32 @@
+{
+  "app_heading": {
+    "text": "Canva Find & Replace",
+    "defaultMessage": "Canva Find & Replace",
+    "description": "Main heading at the top of the app"
+  },
+  "find_label": {
+    "text": "Find:",
+    "defaultMessage": "Find:",
+    "description": "Label next to the input box where users type the text they want to find"
+  },
+  "replace_label": {
+    "text": "Replace with:",
+    "defaultMessage": "Replace with:",
+    "description": "Label next to the input box where users type the replacement text"
+  },
+  "replace_all_button": {
+    "text": "Replace All Text",
+    "defaultMessage": "Replace All Text",
+    "description": "Button at the bottom of the app that triggers replacing text across all pages"
+  },
+  "empty_find_alert": {
+    "text": "Please enter text to find!",
+    "defaultMessage": "Please enter text to find!",
+    "description": "Alert shown when the user clicks 'Replace All Text' without entering anything in the Find input"
+  },
+  "success_alert": {
+    "text": "Text replaced on all pages!",
+    "defaultMessage": "Text replaced on all pages!",
+    "description": "Alert shown when text replacement is successful"
+  }
+}
